@@ -37,7 +37,7 @@ import "./LibraryMenuItems.scss";
 
 import { TextField } from "./TextField";
 
-import { useEditorInterface } from "./App";
+import { useAppProps, useEditorInterface } from "./App";
 
 import { Button } from "./Button";
 
@@ -91,6 +91,7 @@ export default function LibraryMenuItems({
   libraryMenuDescription: ExcalidrawProps["libraryMenuDescription"];
 }) {
   const editorInterface = useEditorInterface();
+  const { libraryMenuEmptyHint } = useAppProps();
   const libraryContainerRef = useRef<HTMLDivElement>(null);
   const scrollPosition = useScrollPosition<HTMLDivElement>(libraryContainerRef);
 
@@ -339,7 +340,7 @@ export default function LibraryMenuItems({
             {t("library.noItems")}
           </div>
           <div className="library-menu-items__no-items__hint">
-            {t("library.hint_emptyLibrary")}
+            {libraryMenuEmptyHint || t("library.hint_emptyLibrary")}
           </div>
         </div>
       ) : hasPrivateLibraryItems ? (
