@@ -101,6 +101,7 @@ const ExcalidrawBase = (props: ExcalidrawProps) => {
     onLibraryChange,
     libraryMenuTitle,
     libraryMenuDescription,
+    libraryMenuEmptyHint,
     renderLibraryBrowseButton,
     onLibrarySaveAs,
     onSaveAsCanvasTemplate,
@@ -251,6 +252,7 @@ const ExcalidrawBase = (props: ExcalidrawProps) => {
           onLibraryChange={onLibraryChange}
           libraryMenuTitle={libraryMenuTitle}
           libraryMenuDescription={libraryMenuDescription}
+          libraryMenuEmptyHint={libraryMenuEmptyHint}
           renderLibraryBrowseButton={renderLibraryBrowseButton}
           onLibrarySaveAs={onLibrarySaveAs}
           onSaveAsCanvasTemplate={onSaveAsCanvasTemplate}
